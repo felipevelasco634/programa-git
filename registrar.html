@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Cita</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="registrar-layout">
+        <div class="container-iz">
+        
+            <h1>Legendary Style</h1>
+            <p class="mn">Menú Principal</p>
+            <hr class="separador">
+
+            <div class="menu-opciones">
+                <a href="registrar.html"><button>Registrar Cita</button></a>
+                <a href="consultar.html"><button>Consultar Citas</button></a>
+                <a href="index.html"><button>Cerrar sesión</button></a>
+                
+            </div>
+        </div>
+        <div class="container-de">
+            <h1>Registrar Cita</h1>
+
+            <form onsubmit="guardarCita(event)" class="form-cita">
+
+                <label>Nombre del cliente</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+
+                <label>Fecha</label>
+                <input type="date" id="fecha" required>
+
+                <label>Hora</label>
+                <input type="time" id="hora" required>
+
+                <label>Servicio</label>
+                <select id="servicio" required>
+                    <option value="">Seleccione un servicio</option>
+                    <option>Corte</option>
+                    <option>Barba</option>
+                    <option>Corte + Barba</option>
+                </select>
+
+                <button type="submit">Guardar Cita</button>
+                <a href="menu.html"><button class="volver">Volver</button></a>
+            </form>
+
+            
+
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
